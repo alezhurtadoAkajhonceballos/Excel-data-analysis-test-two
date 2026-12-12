@@ -1,0 +1,1308 @@
+{
+ "filas_raw": 10800,
+ "columnas_raw": 21,
+ "calidad": {
+  "filas_auxiliares": 806,
+  "duplicados_exactos": 0,
+  "nulos_por_columna": {
+   "Postal Code": 11
+  },
+  "ventas_negativas_o_cero": 0,
+  "descuentos_fuera_rango": 0,
+  "paises": [
+   "United States"
+  ],
+  "categorias": [
+   "Furniture",
+   "Office Supplies",
+   "Technology"
+  ],
+  "regiones": [
+   "Central",
+   "East",
+   "South",
+   "West"
+  ],
+  "segmentos": [
+   "Consumer",
+   "Corporate",
+   "Home Office"
+  ],
+  "modos_envio": [
+   "First Class",
+   "Same Day",
+   "Second Class",
+   "Standard Class"
+  ],
+  "fechas_invalidas": 0,
+  "envios_antes_del_pedido": 0,
+  "filas_limpias": 9994,
+  "rango_fechas": [
+   "2015-01-03",
+   "2018-12-30"
+  ],
+  "pedidos_unicos": 5009,
+  "clientes_unicos": 793,
+  "productos_unicos": 1862,
+  "ciudades": 531,
+  "estados": 49,
+  "lineas_por_pedido": 2.0
+ },
+ "general": {
+  "ventas": 2297200.8603,
+  "utilidad": 286397.0217,
+  "margen_global": 0.12467217240315605,
+  "unidades": 37873,
+  "ticket_promedio": 458.6146656618087,
+  "descuento_medio_pond": 0.14042400031962066,
+  "dias_envio_medio": 3.9584750850510306,
+  "pedidos": 5009,
+  "clientes": 793
+ },
+ "anual": {
+  "2015": {
+   "ventas": 484247.4981,
+   "utilidad": 49543.9741,
+   "pedidos": 969.0,
+   "unidades": 7581.0,
+   "margen": 0.10231126499236734,
+   "ticket": 499.739420123839
+  },
+  "2016": {
+   "ventas": 470532.509,
+   "utilidad": 61618.6037,
+   "pedidos": 1038.0,
+   "unidades": 7979.0,
+   "margen": 0.13095504034557578,
+   "ticket": 453.3068487475915
+  },
+  "2017": {
+   "ventas": 609205.598,
+   "utilidad": 81795.1743,
+   "pedidos": 1315.0,
+   "unidades": 9837.0,
+   "margen": 0.13426530315632457,
+   "ticket": 463.27421901140684
+  },
+  "2018": {
+   "ventas": 733215.2552,
+   "utilidad": 93439.2696,
+   "pedidos": 1687.0,
+   "unidades": 12476.0,
+   "margen": 0.12743770528139442,
+   "ticket": 434.62670729104923
+  }
+ },
+ "crecimiento_total": 0.5141332853073133,
+ "yoy_ultimo": 0.20355961535337053,
+ "cagr": 0.14829824805914638,
+ "mensual": [
+  {
+   "Anio": 2015,
+   "MesN": 1,
+   "ventas": 14236.895,
+   "utilidad": 2450.1907,
+   "pedidos": 32,
+   "margen": 0.1721014799926529
+  },
+  {
+   "Anio": 2015,
+   "MesN": 2,
+   "ventas": 4519.892,
+   "utilidad": 862.3084,
+   "pedidos": 28,
+   "margen": 0.19078075316843854
+  },
+  {
+   "Anio": 2015,
+   "MesN": 3,
+   "ventas": 55691.009,
+   "utilidad": 498.7299,
+   "pedidos": 71,
+   "margen": 0.008955303718774425
+  },
+  {
+   "Anio": 2015,
+   "MesN": 4,
+   "ventas": 28295.345,
+   "utilidad": 3488.8352,
+   "pedidos": 66,
+   "margen": 0.12330067719619604
+  },
+  {
+   "Anio": 2015,
+   "MesN": 5,
+   "ventas": 23648.287,
+   "utilidad": 2738.7096,
+   "pedidos": 69,
+   "margen": 0.1158100626907987
+  },
+  {
+   "Anio": 2015,
+   "MesN": 6,
+   "ventas": 34595.1276,
+   "utilidad": 4976.5244,
+   "pedidos": 66,
+   "margen": 0.1438504421067665
+  },
+  {
+   "Anio": 2015,
+   "MesN": 7,
+   "ventas": 33946.393,
+   "utilidad": -841.4826000000002,
+   "pedidos": 65,
+   "margen": -0.02478857179317992
+  },
+  {
+   "Anio": 2015,
+   "MesN": 8,
+   "ventas": 27909.4685,
+   "utilidad": 5318.105,
+   "pedidos": 72,
+   "margen": 0.19054841549562293
+  },
+  {
+   "Anio": 2015,
+   "MesN": 9,
+   "ventas": 81777.3508,
+   "utilidad": 8328.0994,
+   "pedidos": 130,
+   "margen": 0.1018387037306667
+  },
+  {
+   "Anio": 2015,
+   "MesN": 10,
+   "ventas": 31453.393,
+   "utilidad": 3448.2573,
+   "pedidos": 78,
+   "margen": 0.10963069389683969
+  },
+  {
+   "Anio": 2015,
+   "MesN": 11,
+   "ventas": 78628.7167,
+   "utilidad": 9292.1269,
+   "pedidos": 151,
+   "margen": 0.11817726766994277
+  },
+  {
+   "Anio": 2015,
+   "MesN": 12,
+   "ventas": 69545.6205,
+   "utilidad": 8983.5699,
+   "pedidos": 141,
+   "margen": 0.12917520665445784
+  },
+  {
+   "Anio": 2016,
+   "MesN": 1,
+   "ventas": 18174.0756,
+   "utilidad": -3281.007,
+   "pedidos": 29,
+   "margen": -0.18053226322003416
+  },
+  {
+   "Anio": 2016,
+   "MesN": 2,
+   "ventas": 11951.411,
+   "utilidad": 2813.8508,
+   "pedidos": 36,
+   "margen": 0.2354408864359196
+  },
+  {
+   "Anio": 2016,
+   "MesN": 3,
+   "ventas": 38726.252,
+   "utilidad": 9732.0978,
+   "pedidos": 79,
+   "margen": 0.25130492359549794
+  },
+  {
+   "Anio": 2016,
+   "MesN": 4,
+   "ventas": 34195.2085,
+   "utilidad": 4187.4962,
+   "pedidos": 72,
+   "margen": 0.12245856608828688
+  },
+  {
+   "Anio": 2016,
+   "MesN": 5,
+   "ventas": 30131.6865,
+   "utilidad": 4667.869,
+   "pedidos": 74,
+   "margen": 0.15491562345838158
+  },
+  {
+   "Anio": 2016,
+   "MesN": 6,
+   "ventas": 24797.292,
+   "utilidad": 3335.5572,
+   "pedidos": 68,
+   "margen": 0.13451296214118863
+  },
+  {
+   "Anio": 2016,
+   "MesN": 7,
+   "ventas": 28765.325,
+   "utilidad": 3288.6483,
+   "pedidos": 66,
+   "margen": 0.11432682578764536
+  },
+  {
+   "Anio": 2016,
+   "MesN": 8,
+   "ventas": 36898.3322,
+   "utilidad": 5355.8084,
+   "pedidos": 68,
+   "margen": 0.14515041956286578
+  },
+  {
+   "Anio": 2016,
+   "MesN": 9,
+   "ventas": 64595.918,
+   "utilidad": 8209.1627,
+   "pedidos": 140,
+   "margen": 0.12708485232766567
+  },
+  {
+   "Anio": 2016,
+   "MesN": 10,
+   "ventas": 31404.9235,
+   "utilidad": 2817.366,
+   "pedidos": 87,
+   "margen": 0.08971096522492723
+  },
+  {
+   "Anio": 2016,
+   "MesN": 11,
+   "ventas": 75972.5635,
+   "utilidad": 12474.7884,
+   "pedidos": 158,
+   "margen": 0.1642012303560087
+  },
+  {
+   "Anio": 2016,
+   "MesN": 12,
+   "ventas": 74919.5212,
+   "utilidad": 8016.9659,
+   "pedidos": 161,
+   "margen": 0.10700770335408924
+  },
+  {
+   "Anio": 2017,
+   "MesN": 1,
+   "ventas": 18542.490999999998,
+   "utilidad": 2824.8233,
+   "pedidos": 48,
+   "margen": 0.15234324773300417
+  },
+  {
+   "Anio": 2017,
+   "MesN": 2,
+   "ventas": 22978.815,
+   "utilidad": 5004.5795,
+   "pedidos": 45,
+   "margen": 0.21779101750895336
+  },
+  {
+   "Anio": 2017,
+   "MesN": 3,
+   "ventas": 51715.875,
+   "utilidad": 3611.9680000000003,
+   "pedidos": 86,
+   "margen": 0.06984253867888729
+  },
+  {
+   "Anio": 2017,
+   "MesN": 4,
+   "ventas": 38750.039000000004,
+   "utilidad": 2977.8149,
+   "pedidos": 89,
+   "margen": 0.07684675878648792
+  },
+  {
+   "Anio": 2017,
+   "MesN": 5,
+   "ventas": 56987.728,
+   "utilidad": 8662.1464,
+   "pedidos": 108,
+   "margen": 0.15200020607945625
+  },
+  {
+   "Anio": 2017,
+   "MesN": 6,
+   "ventas": 40344.534,
+   "utilidad": 4750.3781,
+   "pedidos": 97,
+   "margen": 0.11774527126772613
+  },
+  {
+   "Anio": 2017,
+   "MesN": 7,
+   "ventas": 39261.963,
+   "utilidad": 4432.8778999999995,
+   "pedidos": 96,
+   "margen": 0.11290515199150891
+  },
+  {
+   "Anio": 2017,
+   "MesN": 8,
+   "ventas": 31115.3743,
+   "utilidad": 2062.0693,
+   "pedidos": 90,
+   "margen": 0.06627171764409726
+  },
+  {
+   "Anio": 2017,
+   "MesN": 9,
+   "ventas": 73410.0249,
+   "utilidad": 9328.6576,
+   "pedidos": 192,
+   "margen": 0.1270760718676721
+  },
+  {
+   "Anio": 2017,
+   "MesN": 10,
+   "ventas": 59687.745,
+   "utilidad": 16243.142500000002,
+   "pedidos": 105,
+   "margen": 0.27213530181111717
+  },
+  {
+   "Anio": 2017,
+   "MesN": 11,
+   "ventas": 79411.9658,
+   "utilidad": 4011.4075,
+   "pedidos": 183,
+   "margen": 0.05051389245422759
+  },
+  {
+   "Anio": 2017,
+   "MesN": 12,
+   "ventas": 96999.043,
+   "utilidad": 17885.3093,
+   "pedidos": 176,
+   "margen": 0.18438645111168778
+  },
+  {
+   "Anio": 2018,
+   "MesN": 1,
+   "ventas": 43971.374,
+   "utilidad": 7140.4391,
+   "pedidos": 69,
+   "margen": 0.16238835520582093
+  },
+  {
+   "Anio": 2018,
+   "MesN": 2,
+   "ventas": 20301.1334,
+   "utilidad": 1613.8719999999998,
+   "pedidos": 53,
+   "margen": 0.07949664524641761
+  },
+  {
+   "Anio": 2018,
+   "MesN": 3,
+   "ventas": 58872.3528,
+   "utilidad": 14751.891500000002,
+   "pedidos": 118,
+   "margen": 0.2505741795323662
+  },
+  {
+   "Anio": 2018,
+   "MesN": 4,
+   "ventas": 36521.5361,
+   "utilidad": 933.2899999999998,
+   "pedidos": 116,
+   "margen": 0.025554511109405386
+  },
+  {
+   "Anio": 2018,
+   "MesN": 5,
+   "ventas": 44261.1102,
+   "utilidad": 6342.5828,
+   "pedidos": 118,
+   "margen": 0.14329922524175637
+  },
+  {
+   "Anio": 2018,
+   "MesN": 6,
+   "ventas": 52981.7257,
+   "utilidad": 8223.3357,
+   "pedidos": 133,
+   "margen": 0.15521079374732408
+  },
+  {
+   "Anio": 2018,
+   "MesN": 7,
+   "ventas": 45264.416,
+   "utilidad": 6952.6212,
+   "pedidos": 111,
+   "margen": 0.15360015249064518
+  },
+  {
+   "Anio": 2018,
+   "MesN": 8,
+   "ventas": 63120.888,
+   "utilidad": 9040.9557,
+   "pedidos": 111,
+   "margen": 0.14323239083708708
+  },
+  {
+   "Anio": 2018,
+   "MesN": 9,
+   "ventas": 87866.652,
+   "utilidad": 10991.5556,
+   "pedidos": 226,
+   "margen": 0.12509359751182964
+  },
+  {
+   "Anio": 2018,
+   "MesN": 10,
+   "ventas": 77776.9232,
+   "utilidad": 9275.2755,
+   "pedidos": 147,
+   "margen": 0.11925485244703019
+  },
+  {
+   "Anio": 2018,
+   "MesN": 11,
+   "ventas": 118447.825,
+   "utilidad": 9690.1037,
+   "pedidos": 261,
+   "margen": 0.08180904714797423
+  },
+  {
+   "Anio": 2018,
+   "MesN": 12,
+   "ventas": 83829.3188,
+   "utilidad": 8483.346800000001,
+   "pedidos": 224,
+   "margen": 0.10119784964780129
+  }
+ ],
+ "mes_mas_alto": {
+  "mes": "2018-11",
+  "ventas": 118447.825
+ },
+ "mes_mas_bajo": {
+  "mes": "2015-02",
+  "ventas": 4519.892
+ },
+ "share_nov_dic": 0.2950349646010012,
+ "mejores_meses_prom": [
+  "Nov",
+  "Dic",
+  "Sep"
+ ],
+ "categoria": [
+  {
+   "Category": "Furniture",
+   "ventas": 741999.7953,
+   "utilidad": 18451.2728,
+   "pedidos": 1764,
+   "unidades": 8028.0,
+   "margen": 0.024866951334588865,
+   "share": 0.32300170530281774
+  },
+  {
+   "Category": "Office Supplies",
+   "ventas": 719047.032,
+   "utilidad": 122490.8008,
+   "pedidos": 3742,
+   "unidades": 22906.0,
+   "margen": 0.1703515839002865,
+   "share": 0.3130100830216897
+  },
+  {
+   "Category": "Technology",
+   "ventas": 836154.033,
+   "utilidad": 145454.9481,
+   "pedidos": 1544,
+   "unidades": 6939.0,
+   "margen": 0.17395712076891937,
+   "share": 0.3639882116754926
+  }
+ ],
+ "subcategoria": [
+  {
+   "Category": "Technology",
+   "Sub-Category": "Phones",
+   "ventas": 330007.054,
+   "utilidad": 44515.7306,
+   "margen": 0.1348932698874976
+  },
+  {
+   "Category": "Furniture",
+   "Sub-Category": "Chairs",
+   "ventas": 328449.103,
+   "utilidad": 26590.1663,
+   "margen": 0.08095673289142763
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Storage",
+   "ventas": 223843.608,
+   "utilidad": 21278.8264,
+   "margen": 0.09506113035847778
+  },
+  {
+   "Category": "Furniture",
+   "Sub-Category": "Tables",
+   "ventas": 206965.532,
+   "utilidad": -17725.4811,
+   "margen": -0.08564460433923848
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Binders",
+   "ventas": 203412.733,
+   "utilidad": 30221.7633,
+   "margen": 0.1485736062550224
+  },
+  {
+   "Category": "Technology",
+   "Sub-Category": "Machines",
+   "ventas": 189238.631,
+   "utilidad": 3384.7569,
+   "margen": 0.01788618360909618
+  },
+  {
+   "Category": "Technology",
+   "Sub-Category": "Accessories",
+   "ventas": 167380.318,
+   "utilidad": 41936.6357,
+   "margen": 0.2505469950176579
+  },
+  {
+   "Category": "Technology",
+   "Sub-Category": "Copiers",
+   "ventas": 149528.03,
+   "utilidad": 55617.8249,
+   "margen": 0.3719558460042575
+  },
+  {
+   "Category": "Furniture",
+   "Sub-Category": "Bookcases",
+   "ventas": 114879.9963,
+   "utilidad": -3472.556,
+   "margen": -0.030227682032054524
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Appliances",
+   "ventas": 107532.16100000001,
+   "utilidad": 18138.005400000002,
+   "margen": 0.16867516872463859
+  },
+  {
+   "Category": "Furniture",
+   "Sub-Category": "Furnishings",
+   "ventas": 91705.164,
+   "utilidad": 13059.1436,
+   "margen": 0.14240357936658832
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Paper",
+   "ventas": 78479.206,
+   "utilidad": 34053.5693,
+   "margen": 0.43391837195702515
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Supplies",
+   "ventas": 46673.538,
+   "utilidad": -1189.0995,
+   "margen": -0.025476952272184723
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Art",
+   "ventas": 27118.792,
+   "utilidad": 6527.787,
+   "margen": 0.24071083254740847
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Envelopes",
+   "ventas": 16476.402,
+   "utilidad": 6964.1767,
+   "margen": 0.42267581842200747
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Labels",
+   "ventas": 12486.312,
+   "utilidad": 5546.254,
+   "margen": 0.4441867222283089
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Fasteners",
+   "ventas": 3024.28,
+   "utilidad": 949.5182,
+   "margen": 0.3139650429193064
+  }
+ ],
+ "subcategoria_perdida": [
+  {
+   "Category": "Furniture",
+   "Sub-Category": "Tables",
+   "ventas": 206965.532,
+   "utilidad": -17725.4811,
+   "margen": -0.08564460433923848
+  },
+  {
+   "Category": "Furniture",
+   "Sub-Category": "Bookcases",
+   "ventas": 114879.9963,
+   "utilidad": -3472.556,
+   "margen": -0.030227682032054524
+  },
+  {
+   "Category": "Office Supplies",
+   "Sub-Category": "Supplies",
+   "ventas": 46673.538,
+   "utilidad": -1189.0995,
+   "margen": -0.025476952272184723
+  }
+ ],
+ "region": [
+  {
+   "Region": "Central",
+   "ventas": 501239.8908,
+   "utilidad": 39706.3625,
+   "pedidos": 1175,
+   "margen": 0.07921628591177565,
+   "share": 0.2181959355241323
+  },
+  {
+   "Region": "East",
+   "ventas": 678781.24,
+   "utilidad": 91522.78,
+   "pedidos": 1401,
+   "margen": 0.13483398568882074,
+   "share": 0.2954818848149637
+  },
+  {
+   "Region": "South",
+   "ventas": 391721.905,
+   "utilidad": 46749.4303,
+   "pedidos": 822,
+   "margen": 0.11934341609004478,
+   "share": 0.17052139922533532
+  },
+  {
+   "Region": "West",
+   "ventas": 725457.8245,
+   "utilidad": 108418.4489,
+   "pedidos": 1611,
+   "margen": 0.14944831420727203,
+   "share": 0.3158007804355688
+  }
+ ],
+ "top_estados": [
+  {
+   "State": "California",
+   "ventas": 457687.6315,
+   "utilidad": 76381.38709999999,
+   "margen": 0.16688540795754492
+  },
+  {
+   "State": "New York",
+   "ventas": 310876.271,
+   "utilidad": 74038.5486,
+   "margen": 0.23816082315269405
+  },
+  {
+   "State": "Texas",
+   "ventas": 170188.0458,
+   "utilidad": -25729.3563,
+   "margen": -0.15118192455324614
+  },
+  {
+   "State": "Washington",
+   "ventas": 138641.27,
+   "utilidad": 33402.6517,
+   "margen": 0.24092863329944975
+  },
+  {
+   "State": "Pennsylvania",
+   "ventas": 116511.914,
+   "utilidad": -15559.9603,
+   "margen": -0.13354823353086448
+  },
+  {
+   "State": "Florida",
+   "ventas": 89473.708,
+   "utilidad": -3399.3017000000004,
+   "margen": -0.0379921853691366
+  },
+  {
+   "State": "Illinois",
+   "ventas": 80166.101,
+   "utilidad": -12607.887,
+   "margen": -0.1572720494414466
+  },
+  {
+   "State": "Ohio",
+   "ventas": 78258.136,
+   "utilidad": -16971.3766,
+   "margen": -0.2168640535982099
+  },
+  {
+   "State": "Michigan",
+   "ventas": 76269.614,
+   "utilidad": 24463.1876,
+   "margen": 0.3207461834014264
+  },
+  {
+   "State": "Virginia",
+   "ventas": 70636.72,
+   "utilidad": 18597.9504,
+   "margen": 0.26329011879373787
+  }
+ ],
+ "segmento": [
+  {
+   "Segment": "Consumer",
+   "ventas": 1161401.345,
+   "utilidad": 134119.2092,
+   "pedidos": 2586,
+   "margen": 0.11548050101491833,
+   "share": 0.5055723968553313
+  },
+  {
+   "Segment": "Corporate",
+   "ventas": 706146.3668,
+   "utilidad": 91979.134,
+   "pedidos": 1514,
+   "margen": 0.13025505521867398,
+   "share": 0.30739426360295796
+  },
+  {
+   "Segment": "Home Office",
+   "ventas": 429653.1485,
+   "utilidad": 60298.6785,
+   "pedidos": 909,
+   "margen": 0.14034268970334335,
+   "share": 0.18703333954171078
+  }
+ ],
+ "envio": [
+  {
+   "Ship Mode": "First Class",
+   "ventas": 351428.4229,
+   "pedidos": 787,
+   "dias": 2.1820546163849155,
+   "share": 0.15298114717496045
+  },
+  {
+   "Ship Mode": "Same Day",
+   "ventas": 128363.125,
+   "pedidos": 264,
+   "dias": 0.04419889502762431,
+   "share": 0.055878058910023475
+  },
+  {
+   "Ship Mode": "Second Class",
+   "ventas": 459193.5694,
+   "pedidos": 964,
+   "dias": 3.2380462724935732,
+   "share": 0.1998926508063523
+  },
+  {
+   "Ship Mode": "Standard Class",
+   "ventas": 1358215.743,
+   "pedidos": 2994,
+   "dias": 5.00720509383378,
+   "share": 0.5912481431086638
+  }
+ ],
+ "descuentos": [
+  {
+   "banda": "0%",
+   "ventas": 1087908.47,
+   "utilidad": 320987.6032,
+   "lineas": 4798,
+   "margen": 0.2950501922280282,
+   "share_lineas": 0.48008805283169903
+  },
+  {
+   "banda": "1-10%",
+   "ventas": 54369.351,
+   "utilidad": 9029.177,
+   "lineas": 94,
+   "margen": 0.1660710829525995,
+   "share_lineas": 0.009405643386031618
+  },
+  {
+   "banda": "11-20%",
+   "ventas": 792152.8895,
+   "utilidad": 91756.2975,
+   "lineas": 3709,
+   "margen": 0.11583155059614283,
+   "share_lineas": 0.3711226736041625
+  },
+  {
+   "banda": "21-30%",
+   "ventas": 103226.655,
+   "utilidad": -10369.277399999999,
+   "lineas": 227,
+   "margen": -0.10045154906937553,
+   "share_lineas": 0.022713628176906142
+  },
+  {
+   "banda": "31-40%",
+   "ventas": 130911.2428,
+   "utilidad": -25448.1881,
+   "lineas": 233,
+   "margen": -0.1943926858816743,
+   "share_lineas": 0.02331398839303582
+  },
+  {
+   "banda": "41-50%",
+   "ventas": 64403.514,
+   "utilidad": -22999.5392,
+   "lineas": 77,
+   "margen": -0.3571162157394082,
+   "share_lineas": 0.007704622773664198
+  },
+  {
+   "banda": "51%+",
+   "ventas": 64228.738,
+   "utilidad": -76559.0513,
+   "lineas": 856,
+   "margen": -1.1919750205896933,
+   "share_lineas": 0.0856513908345007
+  }
+ ],
+ "lineas_con_perdida": 1871,
+ "ventas_con_perdida": 468707.1548,
+ "share_ventas_perdida": 0.20403403241751783,
+ "margen_desc_bajo": 0.20190038191187742,
+ "margen_desc_alto": -0.4816409623224354,
+ "descuento_punto_equilibrio": 0.1,
+ "top_productos": [
+  {
+   "Product ID": "TEC-CO-10004722",
+   "Product Name": "Canon imageCLASS 2200 Advanced Copier",
+   "Category": "Technology",
+   "ventas": 61599.824,
+   "utilidad": 25199.928,
+   "unidades": 20.0,
+   "margen": 0.40909090909090906
+  },
+  {
+   "Product ID": "OFF-BI-10003527",
+   "Product Name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+   "Category": "Office Supplies",
+   "ventas": 27453.384000000002,
+   "utilidad": 7753.039,
+   "unidades": 31.0,
+   "margen": 0.2824074074074074
+  },
+  {
+   "Product ID": "TEC-MA-10002412",
+   "Product Name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+   "Category": "Technology",
+   "ventas": 22638.48,
+   "utilidad": -1811.0784,
+   "unidades": 6.0,
+   "margen": -0.08
+  },
+  {
+   "Product ID": "FUR-CH-10002024",
+   "Product Name": "HON 5400 Series Task Chairs for Big and Tall",
+   "Category": "Furniture",
+   "ventas": 21870.576,
+   "utilidad": 5.684341886080802e-14,
+   "unidades": 39.0,
+   "margen": 2.599081929109138e-18
+  },
+  {
+   "Product ID": "OFF-BI-10001359",
+   "Product Name": "GBC DocuBind TL300 Electric Binding System",
+   "Category": "Office Supplies",
+   "ventas": 19823.479,
+   "utilidad": 2233.5051000000003,
+   "unidades": 37.0,
+   "margen": 0.11266968325791857
+  },
+  {
+   "Product ID": "OFF-BI-10000545",
+   "Product Name": "GBC Ibimaster 500 Manual ProClick Binding System",
+   "Category": "Office Supplies",
+   "ventas": 19024.5,
+   "utilidad": 760.9799999999996,
+   "unidades": 48.0,
+   "margen": 0.03999999999999998
+  },
+  {
+   "Product ID": "TEC-CO-10001449",
+   "Product Name": "Hewlett Packard LaserJet 3310 Copier",
+   "Category": "Technology",
+   "ventas": 18839.686,
+   "utilidad": 6983.8836,
+   "unidades": 38.0,
+   "margen": 0.37070063694267513
+  },
+  {
+   "Product ID": "TEC-MA-10001127",
+   "Product Name": "HP Designjet T520 Inkjet Large Format Printer - 24\" Color",
+   "Category": "Technology",
+   "ventas": 18374.895,
+   "utilidad": 4094.9766,
+   "unidades": 12.0,
+   "margen": 0.22285714285714284
+  },
+  {
+   "Product ID": "OFF-BI-10004995",
+   "Product Name": "GBC DocuBind P400 Electric Binding System",
+   "Category": "Office Supplies",
+   "ventas": 17965.068,
+   "utilidad": -1878.1662000000003,
+   "unidades": 27.0,
+   "margen": -0.10454545454545457
+  },
+  {
+   "Product ID": "OFF-SU-10000151",
+   "Product Name": "High Speed Automatic Electric Letter Opener",
+   "Category": "Office Supplies",
+   "ventas": 17030.311999999998,
+   "utilidad": -262.00480000000005,
+   "unidades": 11.0,
+   "margen": -0.015384615384615389
+  }
+ ],
+ "ranking_productos": [
+  {
+   "Rank": 1,
+   "Product Name": "Canon imageCLASS 2200 Advanced Copier",
+   "Category": "Technology",
+   "ventas": 61599.824,
+   "utilidad": 25199.928,
+   "margen": 0.40909090909090906
+  },
+  {
+   "Rank": 2,
+   "Product Name": "Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind",
+   "Category": "Office Supplies",
+   "ventas": 27453.384000000002,
+   "utilidad": 7753.039,
+   "margen": 0.2824074074074074
+  },
+  {
+   "Rank": 3,
+   "Product Name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+   "Category": "Technology",
+   "ventas": 22638.48,
+   "utilidad": -1811.0784,
+   "margen": -0.08
+  },
+  {
+   "Rank": 4,
+   "Product Name": "HON 5400 Series Task Chairs for Big and Tall",
+   "Category": "Furniture",
+   "ventas": 21870.576,
+   "utilidad": 5.684341886080802e-14,
+   "margen": 2.599081929109138e-18
+  },
+  {
+   "Rank": 5,
+   "Product Name": "GBC DocuBind TL300 Electric Binding System",
+   "Category": "Office Supplies",
+   "ventas": 19823.479,
+   "utilidad": 2233.5051000000003,
+   "margen": 0.11266968325791857
+  },
+  {
+   "Rank": 6,
+   "Product Name": "GBC Ibimaster 500 Manual ProClick Binding System",
+   "Category": "Office Supplies",
+   "ventas": 19024.5,
+   "utilidad": 760.9799999999996,
+   "margen": 0.03999999999999998
+  },
+  {
+   "Rank": 7,
+   "Product Name": "Hewlett Packard LaserJet 3310 Copier",
+   "Category": "Technology",
+   "ventas": 18839.686,
+   "utilidad": 6983.8836,
+   "margen": 0.37070063694267513
+  },
+  {
+   "Rank": 8,
+   "Product Name": "HP Designjet T520 Inkjet Large Format Printer - 24\" Color",
+   "Category": "Technology",
+   "ventas": 18374.895,
+   "utilidad": 4094.9766,
+   "margen": 0.22285714285714284
+  },
+  {
+   "Rank": 9,
+   "Product Name": "GBC DocuBind P400 Electric Binding System",
+   "Category": "Office Supplies",
+   "ventas": 17965.068,
+   "utilidad": -1878.1662000000003,
+   "margen": -0.10454545454545457
+  },
+  {
+   "Rank": 10,
+   "Product Name": "High Speed Automatic Electric Letter Opener",
+   "Category": "Office Supplies",
+   "ventas": 17030.311999999998,
+   "utilidad": -262.00480000000005,
+   "margen": -0.015384615384615389
+  },
+  {
+   "Rank": 11,
+   "Product Name": "Lexmark MX611dhe Monochrome Laser Printer",
+   "Category": "Technology",
+   "ventas": 16829.901,
+   "utilidad": -4589.973,
+   "margen": -0.2727272727272727
+  },
+  {
+   "Rank": 12,
+   "Product Name": "Martin Yale Chadless Opener Electric Letter Opener",
+   "Category": "Office Supplies",
+   "ventas": 16656.2,
+   "utilidad": -1299.1836,
+   "margen": -0.078
+  },
+  {
+   "Rank": 13,
+   "Product Name": "Ibico EPK-21 Electric Binding System",
+   "Category": "Office Supplies",
+   "ventas": 15875.916000000001,
+   "utilidad": 3345.2823,
+   "margen": 0.2107142857142857
+  },
+  {
+   "Rank": 14,
+   "Product Name": "Riverside Palais Royal Lawyers Bookcase, Royale Cherry Finish",
+   "Category": "Furniture",
+   "ventas": 15610.9656,
+   "utilidad": -669.5448000000001,
+   "margen": -0.042889390519187366
+  },
+  {
+   "Rank": 15,
+   "Product Name": "3D Systems Cube Printer, 2nd Generation, Magenta",
+   "Category": "Technology",
+   "ventas": 14299.89,
+   "utilidad": 3717.9714000000004,
+   "margen": 0.26
+  },
+  {
+   "Rank": 16,
+   "Product Name": "Samsung Galaxy Mega 6.3",
+   "Category": "Technology",
+   "ventas": 13943.668,
+   "utilidad": 1822.7566,
+   "margen": 0.13072289156626507
+  },
+  {
+   "Rank": 17,
+   "Product Name": "Apple iPhone 5",
+   "Category": "Technology",
+   "ventas": 12996.600000000002,
+   "utilidad": 1611.5784,
+   "margen": 0.12399999999999999
+  },
+  {
+   "Rank": 18,
+   "Product Name": "Bretford Rectangular Conference Table Tops",
+   "Category": "Furniture",
+   "ventas": 12995.2915,
+   "utilidad": -327.2331,
+   "margen": -0.025180897250361794
+  },
+  {
+   "Rank": 19,
+   "Product Name": "Global Troy Executive Leather Low-Back Tilter",
+   "Category": "Furniture",
+   "ventas": 12975.382,
+   "utilidad": 951.8620000000001,
+   "margen": 0.07335907335907337
+  },
+  {
+   "Rank": 20,
+   "Product Name": "Canon PC1060 Personal Laser Copier",
+   "Category": "Technology",
+   "ventas": 11619.833999999999,
+   "utilidad": 4570.9347,
+   "margen": 0.39337349397590365
+  }
+ ],
+ "productos_perdida_top": [
+  {
+   "Product ID": "TEC-MA-10000418",
+   "Product Name": "Cubify CubeX 3D Printer Double Head Print",
+   "ventas": 11099.963,
+   "utilidad": -8879.9704,
+   "margen": -0.8
+  },
+  {
+   "Product ID": "TEC-MA-10000822",
+   "Product Name": "Lexmark MX611dhe Monochrome Laser Printer",
+   "ventas": 16829.901,
+   "utilidad": -4589.973,
+   "margen": -0.2727272727272727
+  },
+  {
+   "Product ID": "TEC-MA-10004125",
+   "Product Name": "Cubify CubeX 3D Printer Triple Head Print",
+   "ventas": 7999.98,
+   "utilidad": -3839.9904,
+   "margen": -0.48000000000000004
+  },
+  {
+   "Product ID": "FUR-TA-10000198",
+   "Product Name": "Chromcraft Bull-Nose Wood Oval Conference Tables & Bases",
+   "ventas": 9917.640000000001,
+   "utilidad": -2876.1156,
+   "margen": -0.29
+  },
+  {
+   "Product ID": "FUR-TA-10001889",
+   "Product Name": "Bush Advantage Collection Racetrack Conference Table",
+   "ventas": 9544.725,
+   "utilidad": -1934.3976,
+   "margen": -0.20266666666666666
+  },
+  {
+   "Product ID": "OFF-BI-10004995",
+   "Product Name": "GBC DocuBind P400 Electric Binding System",
+   "ventas": 17965.068,
+   "utilidad": -1878.1662000000003,
+   "margen": -0.10454545454545457
+  },
+  {
+   "Product ID": "TEC-MA-10002412",
+   "Product Name": "Cisco TelePresence System EX90 Videoconferencing Unit",
+   "ventas": 22638.48,
+   "utilidad": -1811.0784,
+   "margen": -0.08
+  },
+  {
+   "Product ID": "OFF-SU-10002881",
+   "Product Name": "Martin Yale Chadless Opener Electric Letter Opener",
+   "ventas": 16656.2,
+   "utilidad": -1299.1836,
+   "margen": -0.078
+  },
+  {
+   "Product ID": "FUR-TA-10001950",
+   "Product Name": "Balt Solid Wood Round Tables",
+   "ventas": 6518.754,
+   "utilidad": -1201.0581,
+   "margen": -0.18424657534246575
+  },
+  {
+   "Product ID": "FUR-TA-10004289",
+   "Product Name": "BoxOffice By Design Rectangular and Half-Moon Meeting Room Tables",
+   "ventas": 1706.25,
+   "utilidad": -1148.4375,
+   "margen": -0.6730769230769231
+  }
+ ],
+ "top_clientes": [
+  {
+   "Customer ID": "SM-20320",
+   "Customer Name": "Sean Miller",
+   "Segment": "Home Office",
+   "ventas": 25043.05,
+   "utilidad": -1980.7393,
+   "pedidos": 5,
+   "margen": -0.07909337321133009
+  },
+  {
+   "Customer ID": "TC-20980",
+   "Customer Name": "Tamara Chand",
+   "Segment": "Corporate",
+   "ventas": 19052.218,
+   "utilidad": 8981.323900000001,
+   "pedidos": 5,
+   "margen": 0.4714056862040945
+  },
+  {
+   "Customer ID": "RB-19360",
+   "Customer Name": "Raymond Buch",
+   "Segment": "Consumer",
+   "ventas": 15117.339,
+   "utilidad": 6976.0959,
+   "pedidos": 6,
+   "margen": 0.46146321783218597
+  },
+  {
+   "Customer ID": "TA-21385",
+   "Customer Name": "Tom Ashbrook",
+   "Segment": "Home Office",
+   "ventas": 14595.62,
+   "utilidad": 4703.7883,
+   "pedidos": 4,
+   "margen": 0.32227396301082106
+  },
+  {
+   "Customer ID": "AB-10105",
+   "Customer Name": "Adrian Barton",
+   "Segment": "Consumer",
+   "ventas": 14473.570999999998,
+   "utilidad": 5444.8055,
+   "pedidos": 10,
+   "margen": 0.3761895043040865
+  },
+  {
+   "Customer ID": "KL-16645",
+   "Customer Name": "Ken Lonsdale",
+   "Segment": "Consumer",
+   "ventas": 14175.229000000001,
+   "utilidad": 806.855,
+   "pedidos": 12,
+   "margen": 0.05692006809907621
+  },
+  {
+   "Customer ID": "SC-20095",
+   "Customer Name": "Sanjit Chand",
+   "Segment": "Consumer",
+   "ventas": 14142.333999999999,
+   "utilidad": 5757.411899999999,
+   "pedidos": 9,
+   "margen": 0.4071047890680562
+  },
+  {
+   "Customer ID": "HL-15040",
+   "Customer Name": "Hunter Lopez",
+   "Segment": "Consumer",
+   "ventas": 12873.297999999999,
+   "utilidad": 5622.4292000000005,
+   "pedidos": 6,
+   "margen": 0.4367512660702798
+  },
+  {
+   "Customer ID": "SE-20110",
+   "Customer Name": "Sanjit Engle",
+   "Segment": "Consumer",
+   "ventas": 12209.438000000002,
+   "utilidad": 2650.6769,
+   "pedidos": 11,
+   "margen": 0.21710064787584812
+  },
+  {
+   "Customer ID": "CC-12370",
+   "Customer Name": "Christopher Conant",
+   "Segment": "Consumer",
+   "ventas": 12129.072000000002,
+   "utilidad": 2177.0493,
+   "pedidos": 5,
+   "margen": 0.1794901786385636
+  }
+ ],
+ "pareto_20pct_productos": 0.7732090832353409,
+ "top10_clientes_share": 0.3061520473695776
+}
